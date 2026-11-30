@@ -18,14 +18,7 @@
  <a href="https://twitter.com/robinhossen636" target="_blank">
      <img height="50" width="165" src="https://github.com/Robin0787/Robin0787/blob/main/images/icons/Twitter.png" />
  </a>
-  
 </p>
-
-<!-- <a target="_blank" href="https://www.facebook.com/robinhossen636/">
-<img height="550" width="100%" src="./images/Dev Card/card.png" />
-</a> -->
-
-## :chart_with_upwards_trend: Current Stats
 
 <br />
 <p align="center">
