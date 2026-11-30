@@ -37,26 +37,24 @@
     <img height=175 alt="Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Robin0787&layout=compact&show_icons=true&count_private=true&theme=react&hide_border=true&background=0E151F&stroke=0E151F&fire=FF1CF7&sideLabels=00F0FF&currStreakNum=FF1CF7&ring=FF1CF7&currStreakLabel=FF1CF7&sideNums=00F0FF" />&nbsp;&nbsp;
 </p>
 
-## :mailbox: Reach me out
-
-<br />
-
-[<p align="center"><img height="50" width="165" src="https://github.com/Robin0787/Robin0787/blob/main/images/icons/Linkedin.png">](https://www.linkedin.com/robinhossen)
-[<img height="50" width="165" src="https://github.com/Robin0787/Robin0787/blob/main/images/icons/Facebook.png">](https://facebook.com/robinhossen636)
-[<img height="50" width="165" src="https://github.com/Robin0787/Robin0787/blob/main/images/icons/Twitter.png"> </p>](https://twitter.com/robinhossen636)
-
 <br />
 
 ## 💻 Technologies & Tools
 
+### ⚙️ AI Engineering
+
+<p align="center">
+  Langchain Langgraph
+</p>
+
 ### 🚀 Frontend Development
 
-[<p align="center"><img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,js,ts,react,next,firebase,redux"> </p>](https://robin-web-dev.netlify.app)
+[<p align="center"><img src="https://skillicons.dev/icons?i=react,next,tailwind,js,ts,next,firebase,redux"> </p>](https://robin-web-dev.netlify.app)
 
 ### ⚙️ Backend Development
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nest,prisma,graphql" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nest,redis,prisma,graphql" />
 </p>
 
 ### 📂 Database
