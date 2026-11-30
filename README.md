@@ -71,9 +71,9 @@
 
 ## :eyes: Current overview
 
-### 🌱 I’m exploring - Nest.js, and GraphQL.
+### 🌱 I’m exploring - LangChain, LangGraph, RAG, Vector DB.
 
-### 🤔 I’m trying - To help people learn web development.
+### 🤔 I’m trying - To make an impact to the ecosystem.
 
 ### ⚡ Fun fact - I love to fix bugs & help people.
 
