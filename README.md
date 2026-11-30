@@ -1,6 +1,6 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=50&pause=0&color=00F1FF&center=true&vCenter=true&multiline=false&random=false&repeat=false&width=1000&height=100&lines=Hey+There!+I+am+Robin)](https://robin-web-dev.netlify.app)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&color=FF1CF7&center=true&vCenter=true&random=false&width=1000&lines=Full-stack+web+developer;Always+learning+new+things)](https://robin-web-dev.netlify.app/)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&color=FF1CF7&center=true&vCenter=true&random=false&width=1000&lines=Software+developer;AI+Engineer+Backend+Developer)](https://robin-web-dev.netlify.app/)
 
 <p align="center">
  <a href="https://robin-web-dev.netlify.app" target="_blank">
@@ -9,10 +9,10 @@
 </p>
 
 <p align="center">
- <a href="https://www.linkedin.com/in/dev-robin" target="_blank">
+ <a href="https://www.linkedin.com/in/web-dev-robin" target="_blank">
      <img height="50" width="165" src="https://github.com/Robin0787/Robin0787/blob/main/images/icons/Linkedin.png" />
  </a>
- <a href="https://facebook.com/robinhossen636" target="_blank">
+ <a href="https://www.facebook.com/WebDevRobin" target="_blank">
      <img height="50" width="165" src="https://github.com/Robin0787/Robin0787/blob/main/images/icons/Facebook.png" />
  </a>
  <a href="https://twitter.com/robinhossen636" target="_blank">
