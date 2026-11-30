@@ -41,7 +41,7 @@
 
 ## 💻 Technologies & Tools
 
-### ⚙️ AI Engineering
+### </> AI Engineering
 
 <p align="center">
   Langchain Langgraph
